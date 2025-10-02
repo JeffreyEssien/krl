@@ -1,0 +1,55 @@
+[
+  {
+    "id": "1",
+    "name": "Mavo",
+    "bio": "Mavo, real name Marvin Oseremen, is an emerging Afrobeats artist from Nigeria known for his street-influenced sounds and hits like Escaladizzy. Signed to Kilogbede Records, he blends raw energy with strategic planning, featuring collaborations with Shallipopi, Zlatan, and Ayra Starr. His swag and lamba define his unique presence, emphasizing purpose over luck. Upcoming projects include Kilometer II and Escaladizzy II. Mavo's music captures urban hustle, minting slangs and weaponizing lamba for mainstream appeal.",
+    "photo": "/Screenshot 2025-10-02 at 2.53.23 PM.jpeg",
+    "images": [
+      "https://i.scdn.co/image/ab67616d00001e0235893bb4df71439deafe7958",
+      "https://i.scdn.co/image/ab67616d00001e027bd6b583f8c4a93b96dcd74d",
+      "https://i.scdn.co/image/ab67616d00001e02eec217db59a84fe7f8e11bc3"
+    ],
+    "releases": [
+      {
+        "title": "Shakabulizzy",
+        "type": "single",
+        "url": "https://open.spotify.com/track/0VrCqCukErAdpwmtaXpiqk",
+        "embed": "https://open.spotify.com/embed/track/0VrCqCukErAdpwmtaXpiqk"
+      },
+      {
+        "title": "Too Busy (feat. Kashcoming)",
+        "type": "video",
+        "url": "https://www.youtube.com/watch?v=LQ2rFmYVzp0",
+        "embed": "https://www.youtube.com/embed/LQ2rFmYVzp0"
+      },
+      {
+        "title": "Escaladizzy II (feat. Shallipopi, Zlatan, Ayra Starr)",
+        "type": "single",
+        "url": "https://open.spotify.com/track/02f69ZvOxhR4Uo6xXsicfT",
+        "embed": "https://open.spotify.com/embed/track/02f69ZvOxhR4Uo6xXsicfT"
+      },
+      {
+        "title": "Tumo Weto",
+        "type": "single",
+        "url": "https://open.spotify.com/track/5eVQcRihBkD938y0zfnbJ4",
+        "embed": "https://open.spotify.com/embed/track/5eVQcRihBkD938y0zfnbJ4"
+      },
+      {
+        "title": "Kilometer II",
+        "type": "album",
+        "url": "https://open.spotify.com/album/2FJH9gV7isBuUno0lqGYBQ",
+        "embed": "https://open.spotify.com/embed/album/2FJH9gV7isBuUno0lqGYBQ"
+      }
+    ],
+    "announcements": [
+      "Kilometer II album coming soon!",
+      "Escaladizzy II single drops this year",
+      "Tour dates and new collaborations announced"
+    ],
+    "social": {
+      "spotify": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9",
+      "instagram": "https://www.instagram.com/mavoswago",
+      "youtube": "https://www.youtube.com/channel/UCiR-EDBpE0T6HfU2OM5zuEQ"
+    }
+  }
+]

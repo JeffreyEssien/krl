@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1",
+    "title": "Shakabulizzy",
+    "artist": "Mavo",
+    "image": "https://i.scdn.co/image/ab67616d00001e0235893bb4df71439deafe7958",
+    "platform": "spotify",
+    "url": "https://open.spotify.com/track/0VrCqCukErAdpwmtaXpiqk"
+  },
+  {
+    "id": "2",
+    "title": "Too Busy (feat. Kashcoming) Visualizer",
+    "artist": "Mavo",
+    "image": "https://img.youtube.com/vi/LQ2rFmYVzp0/maxresdefault.jpg",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/embed/LQ2rFmYVzp0"
+  },
+  {
+    "id": "3",
+    "title": "Escaladizzy II",
+    "artist": "Mavo feat. Shallipopi, Zlatan, Ayra Starr",
+    "image": "https://i.scdn.co/image/ab67616d00001e0235893bb4df71439deafe7958",
+    "platform": "spotify",
+    "url": "https://open.spotify.com/track/02f69ZvOxhR4Uo6xXsicfT"
+  },
+  {
+    "id": "4",
+    "title": "Tumo Weto",
+    "artist": "Mavo",
+    "image": "https://i.scdn.co/image/ab67616d00001e027bd6b583f8c4a93b96dcd74d",
+    "platform": "spotify",
+    "url": "https://open.spotify.com/track/5eVQcRihBkD938y0zfnbJ4"
+  },
+  {
+    "id": "5",
+    "title": "Kilometer II",
+    "artist": "Mavo",
+    "image": "https://i.scdn.co/image/ab67616d00001e0235893bb4df71439deafe7958",
+    "platform": "spotify",
+    "url": "https://open.spotify.com/album/2FJH9gV7isBuUno0lqGYBQ",
+    "type": "album"
+  }
+]

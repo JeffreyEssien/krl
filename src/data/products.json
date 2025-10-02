@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "name": "Kilometer II Digital Album",
+    "type": "digital",
+    "price": 9.99,
+    "image": "https://i.scdn.co/image/ab67616d00001e0235893bb4df71439deafe7958",
+    "isPreorder": false,
+    "waitlist": false
+  },
+  {
+    "id": "2",
+    "name": "Mavo T-Shirt (Official Merch)",
+    "type": "merch",
+    "price": 35,
+    "image": "https://picsum.photos/300/400?random=shirt",
+    "isPreorder": false,
+    "waitlist": false
+  },
+  {
+    "id": "3",
+    "name": "Escaladizzy II Single Download",
+    "type": "digital",
+    "price": 1.99,
+    "image": "https://i.scdn.co/image/ab67616d00001e0235893bb4df71439deafe7958",
+    "isPreorder": false,
+    "waitlist": false
+  },
+  {
+    "id": "4",
+    "name": "KRL Hoodie (Limited Edition)",
+    "type": "merch",
+    "price": 55,
+    "image": "https://picsum.photos/300/400?random=hoodie",
+    "isPreorder": true,
+    "waitlist": false
+  },
+  {
+    "id": "5",
+    "name": "VIP Concert Ticket - Mavo Tour",
+    "type": "ticket",
+    "price": 75,
+    "image": "https://picsum.photos/300/400?random=ticket",
+    "isPreorder": false,
+    "waitlist": false
+  },
+  {
+    "id": "6",
+    "name": "Behind the Scenes Access (Waitlist)",
+    "type": "digital",
+    "price": 4.99,
+    "image": "https://picsum.photos/300/400?random=behind",
+    "isPreorder": false,
+    "waitlist": true
+  }
+]
