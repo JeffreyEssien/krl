@@ -18,7 +18,7 @@ const Hero: React.FC = () => {
       </video>
       
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/50 to-black/80 z-1"></div>
+      <div className="absolute inset-0 bg-gradient-to-b from-black/20 to-black/40 dark:from-black/50 dark:to-black/80 z-1"></div>
       
       {/* Parallax effect wrapper (for scroll) */}
       <div className="parallax absolute inset-0"></div>
@@ -28,7 +28,7 @@ const Hero: React.FC = () => {
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 tracking-tight animate-fade-in">
           Kilogbede Records Ltd.
         </h1>
-        <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed">
+        <p className="text-xl md:text-2xl dark:text-white text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
           Join the Burti Movement
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

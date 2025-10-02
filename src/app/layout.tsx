@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from '../components/Navbar';
+import { ThemeProvider } from 'next-themes';
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,6 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://kilogbederecords.com"),
   title: {
     default: "Kilogbede Records Ltd. - Urban Afrobeat Powerhouse",
     template: "%s | Kilogbede Records Ltd."
@@ -45,8 +47,6 @@ export const metadata: Metadata = {
     description: "Urban Afrobeat Powerhouse | Join the Movement",
     images: ["/twitter-image.jpg"],
   },
-  viewport: "width=device-width, initial-scale=1",
-  themeColor: "#FFD700", // yellow
   icons: {
     icon: "/favicon.ico",
     shortcut: "/favicon-16x16.png",
@@ -57,20 +57,30 @@ export const metadata: Metadata = {
   },
 };
 
+import type { Viewport } from "next";
+
+export const viewport: Viewport = {
+  themeColor: "#FFD700",
+  width: "device-width",
+  initialScale: 1,
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navbar />
-        <main className="pt-16"> {/* Offset for fixed navbar */}
-          {children}
-        </main>
+        <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
+          <Navbar />
+          <main className="pt-16"> {/* Offset for fixed navbar */}
+            {children}
+          </main>
+        </ThemeProvider>
       </body>
     </html>
   );
